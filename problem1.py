@@ -108,7 +108,6 @@ def remove_duplicates(items):
     # TODO: Implement this function
     # Hint: You can use a loop and check if item is already in result list
     # Or convert to set and back to list (but this doesn't preserve order)
-    def remove_duplicates(items):
     result = []
     for item in items:
         if item not in result:
